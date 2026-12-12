@@ -18,18 +18,9 @@ The commands run in Claude Code and Cowork. In Claude chat you can simply ask; C
 
 ## Install
 
-In Claude Code 2.1.275 or later:
+In Claude Code 2.1.275 or later, run `/plugin install lucius --marketplace ailucius/lucius-claude-plugin`.
 
-```
-/plugin install lucius --marketplace ailucius/lucius-claude-plugin
-```
-
-On an older version, add the marketplace first:
-
-```
-/plugin marketplace add ailucius/lucius-claude-plugin
-/plugin install lucius@lucius-ai
-```
+On an older version, add the marketplace first with `/plugin marketplace add ailucius/lucius-claude-plugin`, then run `/plugin install lucius@lucius-ai`.
 
 ## Sign in
 
